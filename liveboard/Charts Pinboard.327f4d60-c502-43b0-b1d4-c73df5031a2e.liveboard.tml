@@ -1,7 +1,7 @@
 guid: 327f4d60-c502-43b0-b1d4-c73df5031a2e
 liveboard:
   name: Charts Pinboard
-  description: repro v3
+  description: repro v4
   visualizations:
   - id: Viz_1
     answer:
