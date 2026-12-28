@@ -1,0 +1,77 @@
+guid: 08f68c3d-7d92-4576-910f-45916b874ec2
+liveboard:
+  name: zz_scal363399_csr
+  description: v1 uses Color
+  visualizations:
+  - id: Viz_1
+    answer:
+      name: Viz
+      tables:
+      - id: LINEORDER
+        name: LINEORDER
+        fqn: 2445fe81-30d6-46fa-9f42-f6b1b4e01623
+      - id: PART
+        name: PART
+        fqn: a7fc012e-bdb3-4e75-9ce4-b3f731d90136
+      joins:
+      - id: Lineorder PartKey - Part PartKey
+        name: Lineorder PartKey - Part PartKey
+        source: LINEORDER
+        destination: PART
+      table_paths:
+      - id: LINEORDER_1
+        table: LINEORDER
+      - id: PART_1
+        table: PART
+        join_path:
+        - join:
+          - Lineorder PartKey - Part PartKey
+      search_query: "[LINEORDER_1::Revenue] [PART_1::Color]"
+      answer_columns:
+      - name: Color
+      - name: Total Revenue
+      table:
+        table_columns:
+        - column_id: Color
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Total Revenue
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Color
+        - Total Revenue
+        client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\",\"columnProperties\": [{\"columnId\": \"Color\",\"columnProperty\": {}},{\"columnId\": \"Total Revenue\",\"columnProperty\": {}}]}"
+      chart:
+        type: ADVANCED_COLUMN
+        chart_columns:
+        - column_id: Color
+        - column_id: Total Revenue
+        client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"gridLines\": {},\"responsiveLayoutPreference\": \"USER_PREFERRED_ON\",\"chartSpecific\": {\"dataFieldArea\": \"column\"}},\"columnProperties\": [{\"columnId\": \"Color\",\"columnProperty\": {}},{\"columnId\": \"Total Revenue\",\"columnProperty\": {}}],\"axisProperties\": [{\"id\": \"8ff5b2d5-5288-4644-bdff-920c45b1a1c6\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Total Revenue\"],\"isOpposite\": false}},{\"id\": \"b651bb83-db30-4fc6-ac77-496d36ec8459\",\"properties\": {\"axisType\": \"X\",\"linkedColumns\": [\"Color\"]}}]}"
+        custom_chart_config:
+        - key: basic
+          dimensions:
+          - key: x-axis
+            axes:
+            - type: FLAT
+              column: Color
+            mode: AXIS_DRIVEN
+          - key: y-axis
+            axes:
+            - type: FLAT
+              column: Total Revenue
+            mode: AXIS_DRIVEN
+          - key: slice-with-color
+            mode: AXIS_DRIVEN
+          - key: trellis-by
+            mode: AXIS_DRIVEN
+        custom_visual_props: "{\"chartSettingsVersion\":\"1\"}"
+      display_mode: TABLE_MODE
+    viz_guid: 07ee6d6a-9b7f-4c1a-a2df-4d4bd39aa343
+  layout:
+    tiles:
+    - visualization_id: Viz_1
+      x: 0
+      "y": 0
+      height: 8
+      width: 12
