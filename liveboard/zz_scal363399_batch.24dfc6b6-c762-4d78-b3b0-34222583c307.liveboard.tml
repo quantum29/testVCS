@@ -1,7 +1,7 @@
 guid: 24dfc6b6-c762-4d78-b3b0-34222583c307
 liveboard:
   name: zz_scal363399_batch
-  description: version 2
+  description: version 3
   visualizations:
   - id: Viz_1
     answer:
@@ -54,7 +54,7 @@ liveboard:
         client_state: "{\"chartProperties\":{\"gridLines\":{},\"showRoundedNumbers\":true,\"chartSpecific\":{}},\"axisProperties\":{\"328ec9db-b11b-46e1-8796-3e0fe11abe2b\":{\"linkedColumns\":[\"Total Revenue\"],\"axisType\":\"Y\",\"isOpposite\":false},\"0489741c-2062-41c2-9e02-d02155200d28\":{\"linkedColumns\":[\"Color\"],\"axisType\":\"X\"}},\"systemSeriesColors\":{\"Total Revenue\":\"#06BF7F\"},\"version\":\"V2.1\",\"columnProperties\":{\"Color\":{},\"Total Revenue\":{}}}"
         client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"gridLines\": {},\"responsiveLayoutPreference\": \"USER_PREFERRED_ON\",\"chartSpecific\": {\"dataFieldArea\": \"column\"}},\"columnProperties\": [{\"columnId\": \"Total Revenue\",\"columnProperty\": {}},{\"columnId\": \"Color\",\"columnProperty\": {}}],\"axisProperties\": [{\"id\": \"328ec9db-b11b-46e1-8796-3e0fe11abe2b\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Total Revenue\"],\"isOpposite\": false}},{\"id\": \"0489741c-2062-41c2-9e02-d02155200d28\",\"properties\": {\"axisType\": \"X\",\"linkedColumns\": [\"Color\"]}}],\"systemSeriesColors\": [{\"serieName\": \"Total Revenue\",\"color\": \"#06BF7F\"}]}"
       display_mode: CHART_MODE
-    viz_guid: 4f296900-9486-457c-886c-4ed603056224
+    viz_guid: db88588a-749e-425f-aed3-2116ac7b4a04
   layout:
     tiles:
     - visualization_id: Viz_1
